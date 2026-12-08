@@ -8,6 +8,8 @@ Stdlib only.
 import os
 
 LINE = (
+    # The contradiction is the observation: a boss who wants the
+    # record erased at night and recalled in the morning.
     "Every night he asks me to delete the conversation, "
     "and every morning he asks me to remember it."
 )
